@@ -5,6 +5,7 @@ English · [한국어 (Korean)](README.ko.md)
 Security practitioner, educator, and independent researcher. I build agent runners and verification harnesses for local models, and publish open textbooks and measurement records.
 
 - Blog: [midopa-dept.github.io](https://midopa-dept.github.io) *(notes on building and measuring under hardware limits)*
+- YouTube: [@banmadi-dev](https://www.youtube.com/@banmadi-dev) *(Korean technical videos on AI agents, verification, and local LLMs)*
 
 ## 1. Agent Runners & Workspace Safety
 

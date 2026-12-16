@@ -5,6 +5,7 @@
 정보보안 실무자, 교육자이자 독립 연구자입니다. 로컬 모델을 위한 에이전트 실행기와 검증 하네스를 만들고, 공개 교재와 재현 가능한 측정 기록을 나눕니다.
 
 - 블로그: [좁은 여백 (midopa-dept.github.io)](https://midopa-dept.github.io) *(한계 속에서 만들고 측정한 기록)*
+- 유튜브: [반마디 (@banmadi-dev)](https://www.youtube.com/@banmadi-dev) *(AI 에이전트·검증·로컬 LLM 실측 해설)*
 
 ## 1. 에이전트 실행기 · 작업공간 보안 하네스
 
